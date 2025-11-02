@@ -1,0 +1,13 @@
+{
+  "name": "merge-time-ranges",
+  "version": "1.0.0",
+  "description": "Utility to merge discontinuous time ranges based on a threshold",
+  "main": "mergeTimeRanges.js",
+  "scripts": {
+    "test": "node test.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs"
+}
